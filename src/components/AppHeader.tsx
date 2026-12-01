@@ -5,10 +5,18 @@ import {
   Text,
   StyleSheet,
 } from 'react-native';
+import {SvgUri} from 'react-native-svg';
 
 const AppHeader = () => {
   return (
     <View style={styles.header}>
+      <View style={styles.logo}>
+        <SvgUri
+          width={24}
+          height={24}
+          uri="https://www.svgrepo.com/show/491589/checkmark-double.svg"
+        />
+      </View>
       <View>
         <Text style={styles.title}>
           To-Do List
@@ -45,7 +53,7 @@ const styles = StyleSheet.create({
     lineHeight: 24,
   },
 
-  settingsButton: {
+  logo: {
     width: 48,
     height: 48,
     borderRadius: 24,
@@ -54,10 +62,6 @@ const styles = StyleSheet.create({
     alignItems: 'center',
   },
 
-  settingsIcon: {
-    fontSize: 24,
-    color: '#5550D8',
-  },
 });
 
 export default AppHeader;

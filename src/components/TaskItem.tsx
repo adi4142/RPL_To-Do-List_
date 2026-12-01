@@ -8,6 +8,8 @@ import {
   StyleSheet,
 } from 'react-native';
 
+import {SvgUri} from 'react-native-svg';
+
 import { Task } from '../types/task';
 
 type Props = {
@@ -67,16 +69,23 @@ const TaskItem = ({
         style={styles.actionButton}
         onPress={() => onEdit(item)}
       >
-        <Text style={styles.editIcon}>✎</Text>
+        <SvgUri
+          width={16}
+          height={16}
+          uri="https://www.svgrepo.com/show/491686/pencil.svg"
+        />
       </TouchableOpacity>
 
       <TouchableOpacity
         style={styles.deleteButton}
         onPress={() => onDelete(item.id)}
       >
-        <Text style={styles.deleteIcon}>✕</Text>
+        <SvgUri
+          width={16}
+          height={16}
+          uri="https://www.svgrepo.com/show/491728/trash.svg"
+        />
       </TouchableOpacity>
-
     </View>
   );
 };
